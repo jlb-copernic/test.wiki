@@ -1,1 +1,6 @@
-Welcome to the test wiki!
+:figure-caption: Imatge
+
+= Wiki de prova!
+
+.Jo pensatiu
+image::images/person.jpg[imatge mostra]
